@@ -1,0 +1,31 @@
+table {
+  width: 100%;
+  margin:50px;
+  border-collapse: collapse;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+th, td {
+  border-bottom: 1px solid gray;
+  padding: 6px 10px;
+  text-align: left;
+}
+
+th {
+  background-color: #e3f3ff;
+  font-weight: bold;
+}
+
+tbody tr:hover {
+  background-color: #f5faff;
+}
+
+a {
+  color: #d1006b;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

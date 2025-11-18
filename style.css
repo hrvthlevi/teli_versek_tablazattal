@@ -1,0 +1,171 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-image: url(forras/kepek/hatter.jpg);
+  margin: 0;
+}
+
+main {
+  background-color: #fffffc;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  width: 80%;
+  max-width: 1200px;
+  margin: 10px auto;
+  display: grid;
+  grid-template-columns: 1fr 3fr 2fr;
+  grid-template-areas:
+    "h h h"
+    "n as ar"
+    "f f f";
+}
+
+header {
+  background-image: url(forras/kepek/fejlec.jpg);
+  text-align: center;
+  color: #fffffc;
+  padding: 5px;
+  grid-area: h;
+}
+
+nav {
+  grid-area: n;
+  margin-left: 20px;
+  margin-right:20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 20px 0 0 0;
+  padding: 0;
+}
+
+nav ul li {
+  margin-bottom: 10px;
+}
+
+nav li a {
+  display: block;
+  text-align: center;
+  padding: 8px;
+  text-decoration: none;
+  color: white;
+  background-color: #008de8;
+  border-radius: 10px;
+  font-weight: bold;
+}
+
+nav li a:hover {
+  background-color: #025288;
+}
+
+aside {
+  grid-area: as;
+  padding-top: 30px;
+  display: grid;
+  justify-items: center;
+}
+
+.polaroid-galeria {
+  position: relative;
+  width: 330px;
+  height: 430px;
+}
+
+.polaroid {
+  position: absolute;
+  background: #fff;
+  padding: 8px 8px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.polaroid img {
+  display: block;
+  width: 170px;
+  height: auto;
+}
+
+.polaroid:nth-child(1) {
+  top: 0px;
+  left: 40px;
+  transform: rotate(-7deg);
+}
+
+.polaroid:nth-child(2) {
+  top: -10px;
+  left: 160px;
+  transform: rotate(6deg);
+}
+
+.polaroid:nth-child(3) {
+  top: 120px;
+  left: 10px;
+  transform: rotate(-4deg);
+}
+
+.polaroid:nth-child(4) {
+  top: 130px;
+  left: 170px;
+  transform: rotate(3deg);
+}
+
+.polaroid:nth-child(5) {
+  top: 300px;
+  left: 20px;
+  transform: rotate(-5deg);
+}
+
+.polaroid:nth-child(6) {
+  top: 295px;
+  left: 190px;
+  transform: rotate(5deg);
+}
+
+.polaroid:nth-child(7) {
+  top: 410px;
+  left: 80px;
+  transform: rotate(-3deg);
+}
+
+.polaroid:nth-child(8) {
+  top: 390px;
+  left: 230px;
+  transform: rotate(2deg);
+}
+
+article {
+  padding: 5px;
+  grid-area: ar;
+  border-left: 1px solid gray;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+footer {
+  padding: 5px;
+  background-color: #13a0ff;
+  text-align: center;
+  grid-area: f;
+}
+
+@media screen and (max-width: 600px) {
+  main {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "h"
+      "n"
+      "as"
+      "ar"
+      "f";
+  }
+  .polaroid-galeria {
+    margin-left: 0;
+    width: 90%;
+    height: 700px;
+    position: relative;
+  }
+  article {
+    border-top: 1px solid gray;
+  }
+}
